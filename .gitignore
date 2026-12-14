@@ -1,5 +1,6 @@
-data/
 .DS_Store
 .venv
 /Section 1/datasets
 *.mat
+*.jpg
+*.pkl
